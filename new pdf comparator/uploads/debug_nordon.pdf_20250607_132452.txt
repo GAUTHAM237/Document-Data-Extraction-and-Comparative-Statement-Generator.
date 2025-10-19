@@ -1,0 +1,126 @@
+Total pages: 2
+Page 1 text length: 2603
+Page 1 tables found: 2
+Page 2 text length: 2278
+Page 2 tables found: 4
+Total extracted keys: 78
+
+Extracted Keys:
+- 4 Auto Control
+- Integrated Ethernet Port
+- Power
+- Color
+- Settings Name, Remark and other information in OSD Menu; Image Flip
+- M IR IP Varifocal Lens Bullet Camera
+ENC
+- FEATURES
+High
+- Smart
+- Specially Designed for Low
+- Anti
+- dB
+Support DC
+- M IR Water Proof E
+- ENC
+- Auto Control
+- Image Flip
+- eyenor
+AREMAC
+TELLUB
+PI
+RI
+DH
+- Dynamic Region of Interest
+- Superior Image HD Color
+- Short Circuit
+- Lux
+- Progress Scan
+- Fixed iris lens
+dWDR
+Support
+- Dark
+- Night
+Image Sensor
+Electronic
+- N Ratio
+Aperture
+WDR
+HLC
+BLC
+- Support over
+- night
+- Water marking
+- Night FULL HD
+- Full
+Output Output Output
+- Model No._table_1
+- Type_table_1
+- Min. Illumination_table_1
+- Day/Night_table_1
+- Electronic Shutter_table_1
+- DNR_table_1
+- WDR_table_1
+- BLC_table_1
+- Code Stream_table_1
+- Max. Size_table_1
+- Settings_table_1
+- Dimension Unit
+- **(YY
+- mm
+Ordering Information
+Part Number Description Standard Quantity
+ENC
+- eyenor
+AREMAC
+TELLUB
+PI
+RI
+DH
+ENC
+- Multi
+- cross
+- LARENEG
+SPECIFICATION
+ENC
+- Built
+- M Self
+- M IR IP Varifocal Lens Bullet Camera
+Dimension Unit
+- YY
+- M IR IP Varifocal Lens Bullet
+- mm
+Ordering Information
+Part
+- mm Varifocal Lens and
+- Carton Box
+- eyenor
+AREMAC
+TELLUB
+PI
+RI
+- YY
+KROWTEN
+Dynamic regional
+- ICMP
+Support
+Password
+- UPnP
+- LARENEG
+SPECIFICATION
+- Line
+- Storage
+- LED_table_1
+- OM_table_1
+- KROWTEN_table_1
+- ECAFRETNI_table_1
+- LARENEG_table_1
+- Part Number_table_2
+- ENC-HBU1V-30R-YY_table_2
+- ENC-HBU3V-30R-YY_table_2
+- ENC-HBU5V-30R-YY_table_2
+- ENC-HBU6V-30R-YY_table_2
+- Part Number_table_3
+- ENC-HBU1V-30R-YY_table_3
+- ENC-HBU3V-30R-YY_table_3
+- ENC-HBU5V-30R-YY_table_3
+- ENC-HBU6V-30R-YY_table_3

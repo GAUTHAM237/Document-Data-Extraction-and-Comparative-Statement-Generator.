@@ -1,0 +1,7 @@
+File1,File2,Key,Similarity Score,Data1,Data2
+Uploads\nordon.pdf,Uploads\hikvision.pdf,Image Sensor,0.0,,2 MP CMOS image sensor
+Uploads\nordon.pdf,Uploads\hikvision.pdf,Frame Rate,0.0,,"PAL: 1080p@25fps
+NTSC: 1080p@30fps"
+Uploads\nordon.pdf,Uploads\hikvision.pdf,WDR,0.0,dWDR,Yes
+Uploads\nordon.pdf,Uploads\hikvision.pdf,HLC,0.0,,Yes
+Uploads\nordon.pdf,Uploads\hikvision.pdf,Lens,0.0,,"3.6 mm, 6 mm fixed lens"

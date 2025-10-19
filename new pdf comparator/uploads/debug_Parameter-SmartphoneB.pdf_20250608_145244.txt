@@ -1,0 +1,9 @@
+Total pages: 1
+Page 1 text length: 181
+Total extracted keys: 3
+
+Extracted Keys:
+- Parameter
+- SmartphoneB
+Parameter
+- Page

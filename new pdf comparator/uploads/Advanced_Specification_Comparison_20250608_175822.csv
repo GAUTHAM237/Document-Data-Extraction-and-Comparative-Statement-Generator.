@@ -1,0 +1,35 @@
+Specification,Base_Value,Compare_Value,Similarity_Score,Match_Type,Compare_File
+Type,Not Found,1MP IR IP Bullet Camera,0,Missing in Base,nordon.pdf
+BLC,Not Found,ON  OFF,0,Missing in Base,nordon.pdf
+Notification,"email,HTTP,HTTPSandTCP",Not Found,0,Missing in Compare,nordon.pdf
+illumination WithWDR-DynamicCapture,Color: WhiteNCSS1002-B,Not Found,0,Missing in Compare,nordon.pdf
+WDR,Not Found,dWDR,0,Missing in Base,nordon.pdf
+Electronic Shutter,Not Found,110000s to 125s,0,Missing in Base,nordon.pdf
+ECAFRETNI,Not Found,Audio Interface,0,Missing in Base,nordon.pdf
+LARENEG,Not Found,Working Conditions,0,Missing in Base,nordon.pdf
+ENCHBU6V30RYY,Not Found,Carton Box,0,Missing in Base,nordon.pdf
+Eventactions Fileupload,"FTP,SFTP,HTTP,HTTPS,networkshareandemail, EricYoung(eay@cryptsoft.com).",Not Found,0,Missing in Compare,nordon.pdf
+Horizontalangleofview,80°-34° installationaids,Not Found,0,Missing in Compare,nordon.pdf
+KROWTEN,Not Found,Intelligent Alarm,0,Missing in Base,nordon.pdf
+Min Illumination,Not Found,Color 0.018Lux  F1.2 BW 0Lux,0,Missing in Base,nordon.pdf
+Color,"0.4lux,B/W:0.06lux,F1.2 IP66-andNEMA4X-rated,IK10impactresistantaluminum",Not Found,0,Missing in Compare,nordon.pdf
+DayNight,Not Found,ICR IR Cut Optical Filter Switch Manual Automatic Timing Alarming Switch.,0,Missing in Base,nordon.pdf
+DNR,Not Found,3D,0,Missing in Base,nordon.pdf
+Minimum Color,"0.1lux,B/W:0.02lux,F1.2 Casing Camera: Metal(zinc)",Not Found,0,Missing in Compare,nordon.pdf
+ENCHBU1V30RYY,Not Found,Carton Box,0,Missing in Base,nordon.pdf
+WDR-DynamicCapture,"Upto120dBdependingonscene, Approvals EN55022ClassB,EN61000-3-2,EN61000-3-3,EN55024,",Not Found,0,Missing in Compare,nordon.pdf
+Settings,Not Found,"Adjustable Image Format Standard Code Rate Brightness Contrast Saturation Sharpness White Balance Image Flip Rotate and
+Mirror AWB AGCAE AIC Privacy Mask DNR  Support over 3 different contents in any area including Date Time Week Channel
+Name Remark and other information in OSD Menu Image Flip Automatic Manual or Scheduled day  night mode Latitude and
+Longitude image model Digital WDR Optical Antiflicker Water marking technology Access port setting.",0,Missing in Base,nordon.pdf
+Max Size,Not Found,"1280720 12530fs 
+Full D1 Multi Code Stream
+Output",0,Missing in Base,nordon.pdf
+Rotation,"Auto,0°,90°,180°,270°includingCorridorFormat",Not Found,0,Missing in Compare,nordon.pdf
+ENCHBU3V30RYY,Not Found,Carton Box,0,Missing in Base,nordon.pdf
+compression MotionJPEG 12.95WorHighPoE,max. 25.5W,Not Found,0,Missing in Compare,nordon.pdf
+Code Stream,Not Found,VBR CBR LBR,0,Missing in Base,nordon.pdf
+ENCHBU5V30RYY,Not Found,Carton Box,0,Missing in Base,nordon.pdf
+OM,Not Found,Type,0,Missing in Base,nordon.pdf
+Weight AXISQ1604-E,3100g(6.8lb),Not Found,0,Missing in Compare,nordon.pdf
+OpenSSLToolkit(http,"//www.openssl.org/),andcryptographicsoftwarewrittenby",Not Found,0,Missing in Compare,nordon.pdf

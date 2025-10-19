@@ -1,0 +1,9 @@
+Specification,Base_Value,Compare_Value,Similarity_Score,Match_Type,Compare_File
+Storage,128 GB,256 GB,66.66666666666667,Partial Match,Smartphone_B_Specs.pdf
+Price,$699,$799,75.0,Partial Match,Smartphone_B_Specs.pdf
+Battery,4500 mAh,5000 mAh,87.5,Partial Match,Smartphone_B_Specs.pdf
+Display Size,6.1 inches,6.5 inches,90.0,Partial Match,Smartphone_B_Specs.pdf
+Rear Camera,50 MP,64 MP,60.0,Partial Match,Smartphone_B_Specs.pdf
+Weight,180 g,200 g,60.0,Partial Match,Smartphone_B_Specs.pdf
+RAM,8 GB,12 GB,66.66666666666667,Partial Match,Smartphone_B_Specs.pdf
+Processor,Snapdragon 8 Gen 2,Exynos 2200,27.586206896551722,Partial Match,Smartphone_B_Specs.pdf

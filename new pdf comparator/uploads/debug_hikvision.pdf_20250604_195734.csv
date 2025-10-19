@@ -1,0 +1,46 @@
+,Extracted Data
+PAL,"1/25 s to 1/50, 000 s"
+NTSC,"1/30 s to 1/50, 000 s"
+Min. illumination Color,"0.0005 Lux @ (F1.0, AGC ON), 0 Lux with white light"
+"3.6 mm, horizontal FOV","83.0°, vertical FOV: 44.4°, diagonal FOV: 98.0°"
+"6 mm, horizontal FOV","51.0°, vertical FOV: 28.5°, diagonal FOV: 58.7°"
+Angle Adjustment Pan,0° to 360°; Tilt: 0° to 180°; Rotate: 0° to 360°
+"Operating Conditions -40 °C to 60 °C (-40 °F to 140 °F), humidity",90% or less (non-condensation)
+"Communication Up the coax, Protocol",HIKVISION-C (TVI output)
+Image Sensor,2 MP CMOS image sensor
+Resolution,1920 (H) × 1080 (V)
+Frame Rate,"PAL: 1080p@25fps
+NTSC: 1080p@30fps"
+Min. illumination,"Color: 0.0005 Lux @ (F1.0, AGC ON), 0 Lux with white light"
+Shutter Time,"PAL: 1/25 s to 1/50, 000 s
+NTSC: 1/30 s to 1/50, 000 s"
+Slow Shutter,Max. 16x
+Lens,"3.6 mm, 6 mm fixed lens"
+Field of View,"3.6 mm, horizontal FOV: 83.0°, vertical FOV: 44.4°, diagonal FOV: 98.0°
+6 mm, horizontal FOV: 51.0°, vertical FOV: 28.5°, diagonal FOV: 58.7°"
+Lens Mount,M16
+Day & Night,Color
+Angle Adjustment,Pan: 0° to 360°; Tilt: 0° to 180°; Rotate: 0° to 360°
+Synchronization,Internal synchronization
+WDR (Wide Dynamic Range),130 dB
+Image Mode,STD/HIGH SAT
+AGC,Yes
+White Balance,Auto/Manual
+HLC,Yes
+BLC (Backlight Compensation),Yes
+Privacy Mask,4 programmable privacy masks
+Motion Detection,4 programmable areas
+WDR,Yes
+Functions,"Brightness, Sharpness, 3D DNR, Mirror, Smart light"
+Video Output,1 HD analog output
+Switch Button,TVI/AHD/CVI/CVBS
+Operating Conditions,"-40 °C to 60 °C (-40 °F to 140 °F), humidity: 90% or less (non-condensation)"
+Power Supply,"12 VDC ±25%
+*You are recommended to use one power adapter to supply the power for one camera."
+Power Consumption,Max. 3 W
+Protection Level,IP67
+Material,Metal
+White Light,Up to 20 m
+Communication,"Up the coax, Protocol: HIKVISION-C (TVI output)"
+Dimensions,"181.4 mm × 70 mm × 68 mm (7.14"" × 2.75"" × 2.68"")"
+Weight,Approx. 390 g (0.86 lb.)

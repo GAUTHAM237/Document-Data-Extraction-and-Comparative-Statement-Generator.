@@ -1,0 +1,123 @@
+File1,File2,Key,Similarity Score,Data1,Data2
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\hikvision.pdf,0,27.338129496402875,Type,
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\hikvision.pdf,1,32.6530612244898,Min. Illumination,Image Sensor
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\hikvision.pdf,2,38.095238095238095,IR Distance,Resolution
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\hikvision.pdf,3,23.350253807106604,Day/Night,Frame Rate
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\hikvision.pdf,4,31.372549019607842,Image Sensor,Min. illumination
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\hikvision.pdf,5,41.91616766467065,Electronic Shutter,Shutter Time
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\hikvision.pdf,6,38.20224719101124,Lens,Slow Shutter
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\hikvision.pdf,7,37.89473684210526,DNR,Lens
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\hikvision.pdf,8,27.385892116182575,"S/N Ratio
+Aperture",Field of View
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\hikvision.pdf,9,38.55421686746988,WDR,Lens Mount
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\hikvision.pdf,10,40.476190476190474,HLC,Day & Night
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\hikvision.pdf,11,30.555555555555557,BLC,Angle Adjustment
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\hikvision.pdf,12,41.32231404958677,Video Compression,Synchronization
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\hikvision.pdf,13,37.60683760683761,Code Stream,WDR (Wide Dynamic Range)
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\hikvision.pdf,14,30.952380952380953,Audio Compression,
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\hikvision.pdf,15,13.031161473087815,Max. Size,Image Mode
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\hikvision.pdf,16,39.50617283950617,Frame Rate,AGC
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\hikvision.pdf,17,12.969283276450517,Settings,White Balance
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\hikvision.pdf,18,38.095238095238095,Exposure mode,HLC
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\hikvision.pdf,19,31.137724550898206,Type,BLC (Backlight Compensation)
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\hikvision.pdf,20,23.021582733812952,Intelligent Alarm,Privacy Mask
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\hikvision.pdf,21,42.47787610619469,Dynamic ROI,Motion Detection
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\hikvision.pdf,22,23.529411764705888,Protocols,WDR
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\hikvision.pdf,23,39.69465648854962,Onvif,Functions
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\hikvision.pdf,24,10.473815461346636,General,
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\hikvision.pdf,25,38.983050847457626,Audio Interface,Video Output
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\hikvision.pdf,26,34.14634146341463,Communication,Switch Button
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\hikvision.pdf,27,36.8421052631579,Alarm,
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\hikvision.pdf,28,36.09756097560975,"Storage Card
+Interface",Operating Conditions
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\hikvision.pdf,29,38.70967741935484,Video Output,Power Supply
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\hikvision.pdf,30,33.54838709677419,Working Conditions,Power Consumption
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\hikvision.pdf,31,42.85714285714286,Power Supply,Protection Level
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\hikvision.pdf,32,31.034482758620683,Dimension(mm),Material
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\hikvision.pdf,33,44.859813084112155,Weight(with package),White Light
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\hikvision.pdf,34,33.75,,Communication
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\hikvision.pdf,35,27.751196172248804,,Dimensions
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\hikvision.pdf,36,20.76502732240437,,Weight
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\honeywell.pdf,0,45.85987261146497,Type,
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\honeywell.pdf,1,54.01459854014598,Min. Illumination,
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\honeywell.pdf,2,76.0,IR Distance,
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\honeywell.pdf,3,42.93785310734464,Day/Night,
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\honeywell.pdf,4,73.26732673267327,Image Sensor,
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\honeywell.pdf,5,45.833333333333336,Electronic Shutter,
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\honeywell.pdf,6,56.91056910569105,Lens,
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\honeywell.pdf,7,44.29530201342282,DNR,
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\honeywell.pdf,8,49.6551724137931,"S/N Ratio
+Aperture",
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\honeywell.pdf,9,46.15384615384615,WDR,
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\honeywell.pdf,10,61.261261261261254,HLC,
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\honeywell.pdf,11,40.49079754601227,BLC,
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\honeywell.pdf,12,51.96850393700787,Video Compression,
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\honeywell.pdf,13,43.113772455089816,Code Stream,
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\honeywell.pdf,14,46.34146341463414,Audio Compression,
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\honeywell.pdf,15,23.03664921465969,Max. Size,
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\honeywell.pdf,16,53.125,Frame Rate,
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\honeywell.pdf,17,15.763546798029559,Settings,
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\honeywell.pdf,18,54.400000000000006,Exposure mode,
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\honeywell.pdf,19,40.65934065934066,Type,
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\honeywell.pdf,20,30.714285714285715,Intelligent Alarm,
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\honeywell.pdf,21,54.6875,Dynamic ROI,
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\honeywell.pdf,22,33.333333333333336,Protocols,
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\honeywell.pdf,23,47.05882352941176,Onvif,
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\honeywell.pdf,24,21.07623318385651,General,
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\honeywell.pdf,25,49.68944099378882,Audio Interface,
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\honeywell.pdf,26,53.333333333333336,Communication,
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\honeywell.pdf,27,51.06382978723405,Alarm,
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\honeywell.pdf,28,43.70860927152318,"Storage Card
+Interface",
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\honeywell.pdf,29,56.666666666666664,Video Output,
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\honeywell.pdf,30,35.71428571428571,Working Conditions,
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\honeywell.pdf,31,27.755102040816325,Power Supply,
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\honeywell.pdf,32,25.139664804469277,Dimension(mm),
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\honeywell.pdf,33,15.410958904109584,Weight(with package),
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\honeywell.pdf,34,23.529411764705888,,
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\honeywell.pdf,35,27.628865979381445,,
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\honeywell.pdf,36,39.047619047619044,,
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\honeywell.pdf,37,42.42424242424242,,
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\honeywell.pdf,38,39.603960396039604,,
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\honeywell.pdf,39,29.31596091205212,,
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\honeywell.pdf,40,41.9753086419753,,
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\honeywell.pdf,41,43.58974358974359,,
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\honeywell.pdf,42,30.508474576271183,,
+C:\Users\egaut\Downloads\nordon.pdf,C:\Users\egaut\Downloads\honeywell.pdf,43,43.05555555555556,,
+C:\Users\egaut\Downloads\hikvision.pdf,C:\Users\egaut\Downloads\honeywell.pdf,0,36.66666666666667,,
+C:\Users\egaut\Downloads\hikvision.pdf,C:\Users\egaut\Downloads\honeywell.pdf,1,39.13043478260869,Image Sensor,
+C:\Users\egaut\Downloads\hikvision.pdf,C:\Users\egaut\Downloads\honeywell.pdf,2,36.7816091954023,Resolution,
+C:\Users\egaut\Downloads\hikvision.pdf,C:\Users\egaut\Downloads\honeywell.pdf,3,32.692307692307686,Frame Rate,
+C:\Users\egaut\Downloads\hikvision.pdf,C:\Users\egaut\Downloads\honeywell.pdf,4,29.850746268656714,Min. illumination,
+C:\Users\egaut\Downloads\hikvision.pdf,C:\Users\egaut\Downloads\honeywell.pdf,5,29.931972789115648,Shutter Time,
+C:\Users\egaut\Downloads\hikvision.pdf,C:\Users\egaut\Downloads\honeywell.pdf,6,29.629629629629626,Slow Shutter,
+C:\Users\egaut\Downloads\hikvision.pdf,C:\Users\egaut\Downloads\honeywell.pdf,7,29.5774647887324,Lens,
+C:\Users\egaut\Downloads\hikvision.pdf,C:\Users\egaut\Downloads\honeywell.pdf,8,27.77777777777778,Field of View,
+C:\Users\egaut\Downloads\hikvision.pdf,C:\Users\egaut\Downloads\honeywell.pdf,9,26.66666666666667,Lens Mount,
+C:\Users\egaut\Downloads\hikvision.pdf,C:\Users\egaut\Downloads\honeywell.pdf,10,32.25806451612904,Day & Night,
+C:\Users\egaut\Downloads\hikvision.pdf,C:\Users\egaut\Downloads\honeywell.pdf,11,32.12435233160622,Angle Adjustment,
+C:\Users\egaut\Downloads\hikvision.pdf,C:\Users\egaut\Downloads\honeywell.pdf,12,38.983050847457626,Synchronization,
+C:\Users\egaut\Downloads\hikvision.pdf,C:\Users\egaut\Downloads\honeywell.pdf,13,30.555555555555557,WDR (Wide Dynamic Range),
+C:\Users\egaut\Downloads\hikvision.pdf,C:\Users\egaut\Downloads\honeywell.pdf,14,22.033898305084744,,
+C:\Users\egaut\Downloads\hikvision.pdf,C:\Users\egaut\Downloads\honeywell.pdf,15,37.383177570093466,Image Mode,
+C:\Users\egaut\Downloads\hikvision.pdf,C:\Users\egaut\Downloads\honeywell.pdf,16,25.806451612903224,AGC,
+C:\Users\egaut\Downloads\hikvision.pdf,C:\Users\egaut\Downloads\honeywell.pdf,17,34.285714285714285,White Balance,
+C:\Users\egaut\Downloads\hikvision.pdf,C:\Users\egaut\Downloads\honeywell.pdf,18,29.885057471264364,HLC,
+C:\Users\egaut\Downloads\hikvision.pdf,C:\Users\egaut\Downloads\honeywell.pdf,19,30.630630630630627,BLC (Backlight Compensation),
+C:\Users\egaut\Downloads\hikvision.pdf,C:\Users\egaut\Downloads\honeywell.pdf,20,31.034482758620683,Privacy Mask,
+C:\Users\egaut\Downloads\hikvision.pdf,C:\Users\egaut\Downloads\honeywell.pdf,21,38.01652892561983,Motion Detection,
+C:\Users\egaut\Downloads\hikvision.pdf,C:\Users\egaut\Downloads\honeywell.pdf,22,37.9746835443038,WDR,
+C:\Users\egaut\Downloads\hikvision.pdf,C:\Users\egaut\Downloads\honeywell.pdf,23,33.9622641509434,Functions,
+C:\Users\egaut\Downloads\hikvision.pdf,C:\Users\egaut\Downloads\honeywell.pdf,24,30.107526881720425,,
+C:\Users\egaut\Downloads\hikvision.pdf,C:\Users\egaut\Downloads\honeywell.pdf,25,27.73722627737226,Video Output,
+C:\Users\egaut\Downloads\hikvision.pdf,C:\Users\egaut\Downloads\honeywell.pdf,26,30.76923076923077,Switch Button,
+C:\Users\egaut\Downloads\hikvision.pdf,C:\Users\egaut\Downloads\honeywell.pdf,27,25.688073394495415,,
+C:\Users\egaut\Downloads\hikvision.pdf,C:\Users\egaut\Downloads\honeywell.pdf,28,27.27272727272727,Operating Conditions,
+C:\Users\egaut\Downloads\hikvision.pdf,C:\Users\egaut\Downloads\honeywell.pdf,29,28.260869565217394,Power Supply,
+C:\Users\egaut\Downloads\hikvision.pdf,C:\Users\egaut\Downloads\honeywell.pdf,30,28.800000000000004,Power Consumption,
+C:\Users\egaut\Downloads\hikvision.pdf,C:\Users\egaut\Downloads\honeywell.pdf,31,14.479638009049777,Protection Level,
+C:\Users\egaut\Downloads\hikvision.pdf,C:\Users\egaut\Downloads\honeywell.pdf,32,13.245033112582782,Material,
+C:\Users\egaut\Downloads\hikvision.pdf,C:\Users\egaut\Downloads\honeywell.pdf,33,9.041591320072328,White Light,
+C:\Users\egaut\Downloads\hikvision.pdf,C:\Users\egaut\Downloads\honeywell.pdf,34,19.263456090651555,Communication,
+C:\Users\egaut\Downloads\hikvision.pdf,C:\Users\egaut\Downloads\honeywell.pdf,35,18.309859154929576,Dimensions,
+C:\Users\egaut\Downloads\hikvision.pdf,C:\Users\egaut\Downloads\honeywell.pdf,36,28.099173553719005,Weight,

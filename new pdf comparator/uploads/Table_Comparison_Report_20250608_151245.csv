@@ -1,0 +1,18 @@
+Base_Table,Compare_Table,Comparison_Type,Similarity_Score,Base_Value,Compare_Value,Match_Details
+PDFPlumber_Page1_Table0,PDFPlumber_Page1_Table0,"Cell[0,0]",100.0,Display Size,Display Size,"Row 0, Column 0"
+PDFPlumber_Page1_Table0,PDFPlumber_Page1_Table0,"Cell[1,0]",100.0,Processor,Processor,"Row 1, Column 0"
+PDFPlumber_Page1_Table0,PDFPlumber_Page1_Table0,"Cell[2,0]",100.0,RAM,RAM,"Row 2, Column 0"
+PDFPlumber_Page1_Table0,PDFPlumber_Page1_Table0,"Cell[3,0]",100.0,Storage,Storage,"Row 3, Column 0"
+PDFPlumber_Page1_Table0,PDFPlumber_Page1_Table0,"Cell[4,0]",100.0,Rear Camera,Rear Camera,"Row 4, Column 0"
+PDFPlumber_Page1_Table0,PDFPlumber_Page1_Table0,"Cell[5,0]",100.0,Battery,Battery,"Row 5, Column 0"
+PDFPlumber_Page1_Table0,PDFPlumber_Page1_Table0,"Cell[6,0]",100.0,Weight,Weight,"Row 6, Column 0"
+PDFPlumber_Page1_Table0,PDFPlumber_Page1_Table0,"Cell[7,0]",100.0,Price,Price,"Row 7, Column 0"
+PDFPlumber_Page1_Table0,PDFPlumber_Page1_Table0,"Cell[0,1]",90.0,6.1 inches,6.5 inches,"Row 0, Column 1"
+PDFPlumber_Page1_Table0,PDFPlumber_Page1_Table0,"Cell[1,1]",27.586206896551722,Snapdragon 8 Gen 2,Exynos 2200,"Row 1, Column 1"
+PDFPlumber_Page1_Table0,PDFPlumber_Page1_Table0,"Cell[2,1]",66.66666666666667,8 GB,12 GB,"Row 2, Column 1"
+PDFPlumber_Page1_Table0,PDFPlumber_Page1_Table0,"Cell[3,1]",66.66666666666667,128 GB,256 GB,"Row 3, Column 1"
+PDFPlumber_Page1_Table0,PDFPlumber_Page1_Table0,"Cell[4,1]",60.0,50 MP,64 MP,"Row 4, Column 1"
+PDFPlumber_Page1_Table0,PDFPlumber_Page1_Table0,"Cell[5,1]",87.5,4500 mAh,5000 mAh,"Row 5, Column 1"
+PDFPlumber_Page1_Table0,PDFPlumber_Page1_Table0,"Cell[6,1]",60.0,180 g,200 g,"Row 6, Column 1"
+PDFPlumber_Page1_Table0,PDFPlumber_Page1_Table0,"Cell[7,1]",75.0,$699,$799,"Row 7, Column 1"
+PDFPlumber_Page1_Table0,PDFPlumber_Page1_Table0,Overall_Content,84.0909090909091,Table with 8x2 cells,Table with 8x2 cells,Content similarity between full tables

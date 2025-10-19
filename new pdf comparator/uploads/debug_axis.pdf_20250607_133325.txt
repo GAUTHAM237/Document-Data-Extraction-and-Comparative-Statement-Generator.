@@ -1,0 +1,86 @@
+Total pages: 2
+Page 1 text length: 845
+Page 1 tables found: 1
+Page 2 text length: 4890
+Total extracted keys: 67
+
+Extracted Keys:
+- E Network Camera
+Outdoor
+- WithWideDynamicRange
+- The remote back focus function enables fine
+- X
+- Arctic Temperature Control ensures safe start
+- Wide Dynamic Range
+- HDTV
+- night
+- Remote back
+- Horizontalangleofview
+- Minimum Color
+- illumination WithWDR-DynamicCapture
+- Color
+- compression MotionJPEG 12.95WorHighPoE
+- Rotation
+- WDR-DynamicCapture
+- Weight AXISQ1604-E
+- OpenSSLToolkit(http
+- Eventactions Fileupload
+- Notification
+- E Network Camera
+Camera Pre
+- CS
+- P
+- Built
+- installationaids
+Dayandnight Automaticallyremovableinfrared
+- illumination WithWDR
+- MPEG
+- BASE
+- Controllableframerateandbandwidth Supportforrecordingtodedicatednetwork
+- Backlight Operating
+- Textand conditions downto
+- includingCorridorFormat
+WDR
+- ICES
+- Audiostreaming Two
+- Audio AAC
+- MIB
+- withOne
+- AXISDigitalAutotrackingandthird
+- Remotebackfocus
+Horizontalangleofview
+- cutfilter General
+Minimum Color
+- DynamicCapture
+- WorHighPoE
+- E
+- http
+- Sendvideoclip
+Notification
+- com
+AXIS
+- WDRmode
+Lens
+- installationaids
+Dayandnight
+- impactresistantaluminum
+- s
+Memory
+- mmline
+- fps
+- SDXCcard
+- Imagesettings
+- Approvals
+- Shadowandhighlightrecovery
+- Audiostreaming
+- compression
+- Audio
+- Network
+Security
+- Optional
+- accessories
+- specificationsat Video
+- software
+- Eventtriggers
+- HTTPSandTCP
+- ndVAPIXareregisteredtrademarks

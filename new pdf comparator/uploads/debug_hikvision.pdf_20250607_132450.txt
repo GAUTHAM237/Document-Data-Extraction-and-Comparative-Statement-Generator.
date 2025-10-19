@@ -1,0 +1,101 @@
+Total pages: 3
+Page 1 text length: 309
+Page 2 text length: 1442
+Page 2 tables found: 1
+Page 3 text length: 203
+Total extracted keys: 78
+
+Extracted Keys:
+- DS
+- HIKVISION
+- DFT
+- MP high performance
+- Full time
+- mm fixed
+- Up to
+- OSD
+- PAL
+- NTSC
+- Min. illumination Color
+- 3.6 mm, horizontal FOV
+- 6 mm, horizontal FOV
+- Angle Adjustment Pan
+- Operating Conditions -40 °C to 60 °C (-40 °F to 140 °F), humidity
+- Communication Up the coax, Protocol
+- CVBS
+General
+Operating Conditions
+- Frame Rate
+NTSC
+- illumination Color
+- Shutter Time
+NTSC
+- horizontal FOV
+- Night Color
+Angle Adjustment Pan
+- humidity
+- Protocol
+- Specification
+Camera
+Image
+- fps
+Frame
+- Lux with white
+- s
+Shutter
+- s
+Slow Shutter
+- Field of
+- Lens Mount
+- Night
+- Synchronization Internal
+- dB
+- HIGH SAT
+AGC
+- Manual
+HLC
+- Yes
+Privacy Mask
+- CVBS
+- Power
+- You are recommended to use one
+- Image Sensor_table_0
+- Resolution_table_0
+- Frame Rate_table_0
+- Min. illumination_table_0
+- Shutter Time_table_0
+- Slow Shutter_table_0
+- Lens_table_0
+- Field of View_table_0
+- Lens Mount_table_0
+- Day & Night_table_0
+- Angle Adjustment_table_0
+- Synchronization_table_0
+- WDR (Wide Dynamic Range)_table_0
+- Image Mode_table_0
+- AGC_table_0
+- White Balance_table_0
+- HLC_table_0
+- BLC (Backlight Compensation)_table_0
+- Privacy Mask_table_0
+- Motion Detection_table_0
+- WDR_table_0
+- Functions_table_0
+- Video Output_table_0
+- Switch Button_table_0
+- Operating Conditions_table_0
+- Power Supply_table_0
+- Power Consumption_table_0
+- Protection Level_table_0
+- Material_table_0
+- White Light_table_0
+- Communication_table_0
+- Dimensions_table_0
+- Weight_table_0
+- Order Model
+DS
+- Accessory
+DS
+- Order Model
+- mm
+- Accessory

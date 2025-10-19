@@ -1,0 +1,177 @@
+Total pages: 4
+Page 1 text length: 2732
+Page 1 tables found: 1
+Page 2 text length: 659
+Page 2 tables found: 2
+Page 3 text length: 3694
+Page 3 tables found: 2
+Page 4 text length: 1355
+Page 4 tables found: 4
+Total extracted keys: 148
+
+Extracted Keys:
+- • 1/2.7" 2 MP • True WDR
+- progressive scan 20 fps, or 1080p at cabling options; storage
+- The Honeywell indoor TDN low
+- hassle
+- ensures glare
+- Night provides vivid colour images by day and
+clear black
+- E xcellent low
+- Built
+- True WDR
+- storage
+- Indoor WDR IR Minidome IP
+- range of indoor IP
+- Superior Image
+- MP
+- ensures
+- Night provides vivid colour
+- E xcellent
+- zoom
+- and MJPEG
+- of illumination in dimly lit
+- V DC inputs where PoE
+- is
+- Smart IR technology provides
+- R emote
+- working temperature
+- ONVIF Profile S and G
+- S ecurity features include
+- NVR installations card for
+- On board
+- up to
+- Excellent low
+- VAC inputs micro SD card
+- mm or
+- ONVIF profile S
+- IR
+- Up to triple stream
+depending
+- network failure, and/or camera tampering. Automated responses include
+- Automated responses include
+- and recording a video clip of
+- mm
+- VIDEO STANDARD NTSC/PAL H3W2GR1/H3W2GR2 (PAL)
+- H3W2GR1/H3W2GR2 (NTSC)
+- H3W2GR1/H3W2GR2
+- IMAGE SENSOR RATE STREAM H3W4GR1 (PAL)
+- H3W4GR1
+- NUMBER OF PIXELS H3W2GR1/H3W2GR2
+- (H×V) H3W4GR1
+- H3W2GR1/H3W4GR1
+- H3W2GR2
+- HORIZONTAL ANGLE H3W2GR1/H3W4GR1
+- OF VIEW H3W2GR2
+- RESOLUTION H3W4GR1
+- H3W2GR1/H3W2GR2 (PAL)
+- MAIN H3W4GR1 (PAL)
+- FRAME H3W4GR1 (NTSC)
+- SUB H3W2GR1/H3W2GR2 (NTSC)
+- H3W4GR1 (PAL)
+- H3W4GR1 (NTSC)
+- MP progressive CMOS CIF
+- F W
+- dB or more ETHERNET RJ
+- TWO
+- TEMPERATURE
+- non
+- SXGA
+- CIF
+- STREAM CIF
+- NOTE
+- fps
+SCANNING SYSTEM
+- AAC
+- AUDIO STREAM Dual
+- depending on scene
+- USER ACCESS
+- HLC
+- Manual
+- PoE IEEE
+- Class
+- CONSTRUCTION Plastic
+- COLOUR
+RECORDING
+- MJPEG
+- with Analog
+- CSA
+- Some development may be
+- field as they mature over
+- with
+- FRAME
+RATE_table_0
+- AUDIO COMPRESSION_table_0
+- AUDIO STREAM_table_0
+- ETHERNET_table_0
+- PROTOCOLS*_table_0
+- COMPATIBILITY_table_0
+- MAX. USER ACCESS_table_0
+- LANGUAGES
+SUPPORTED_table_0
+- INPUT VOLTAGE_table_0
+- AC FREQUENCY_table_0
+- POWER CONSUMPTION_table_0
+- DIMENSIONS_table_0
+- PRODUCT WEIGHT_table_0
+- PACKAGE WEIGHT_table_0
+- CONSTRUCTION_table_0
+- CONSTRUCTION
+COLOUR_table_0
+- RECORDING AND
+STORAGE_table_0
+- TEMPERATURE_table_0
+- RELATIVE HUMIDITY_table_0
+- EMISSIONS_table_0
+- IMMUNITY_table_0
+- SAFETY_table_0
+- SCANNING SYSTEM_table_1
+- IMAGE SENSOR_table_1
+- NUMBER OF PIXELS
+(H×V)_table_1
+- MINIMUM
+ILLUMINATION_table_1
+- S/N RATIO_table_1
+- ELECTRONIC SHUTTER
+SPEED_table_1
+- IR DISTANCE_table_1
+- DAY/NIGHT_table_1
+- BACKLIGHT
+COMPENSATION_table_1
+- WIDE DYNAMIC RANGE_table_1
+- WHITE BALANCE_table_1
+- GAIN CONTROL_table_1
+- NOISE REDUCTION_table_1
+- PRIVACY MASKING_table_1
+- CORRIDOR MODE_table_1
+- LENS_table_1
+- HORIZONTAL ANGLE
+OF VIEW_table_1
+- AUDIO/TWO-WAY_table_1
+- ALARM INPUT/OUTPUT_table_1
+- VIDEO COMPRESSION_table_1
+- RESOLUTION_table_1
+- FRAME
+RATE_table_1
+- (http
+- Tel
+- Fax
+- G
+- Network TDN Low
+- HSFV
+- http
+- Refer to
+- to learn more
+about our open
+- mm MFZ
+- me
+Honeywell Security and Fire
+- E
+December
+- Honeywell International
+- H3G-CB_table_1
+- H3G-SB_table_1
+- HD3-MK2_table_1
+- H3W2GR1_table_2
+- H3W2GR2_table_2
+- H3W4GR1_table_2

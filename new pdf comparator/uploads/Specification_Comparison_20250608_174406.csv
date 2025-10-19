@@ -1,0 +1,16 @@
+Specification,Base_Value,Compare_Value,Similarity_Score,Match_Type,Compare_File
+Resolution,1280x960 to 160x90,1920 x 1080,55.172413793103445,Partial Match,Hikvision_Camera_Specs.pdf
+Operating Conditions,40 C to 50 C,40 C to 60 C,91.66666666666666,Partial Match,Hikvision_Camera_Specs.pdf
+DayNight,Yes with IRcut filter,Full time color,33.333333333333336,Partial Match,Hikvision_Camera_Specs.pdf
+Frame Rate PAL,Not Found,1080p25fps NTSC 1080p30fps,0.0,Missing in Base,Hikvision_Camera_Specs.pdf
+Dimensions,161 x 142 x 404 mm,181.4 70 68 mm,50.0,Partial Match,Hikvision_Camera_Specs.pdf
+Min Illumination,Color 0.1 lux BW 0.02 lux,Color 0.0005 Lux  F1.0 AGC ON,59.25925925925925,Partial Match,Hikvision_Camera_Specs.pdf
+Protection,IP66 NEMA 4X IK10,IP67,28.57142857142857,Partial Match,Hikvision_Camera_Specs.pdf
+Weight,3100 g,390 g,72.72727272727273,Partial Match,Hikvision_Camera_Specs.pdf
+WDR,Up to 120 dB,130 dB,55.55555555555556,Partial Match,Hikvision_Camera_Specs.pdf
+Lens,2.88 mm F1.2 Varifocal,3.6 mm  6 mm fixed,35.0,Partial Match,Hikvision_Camera_Specs.pdf
+Camera Model,AXIS Q1604E,DS2CE10DFTF,27.27272727272727,Partial Match,Hikvision_Camera_Specs.pdf
+Power,PoE IEEE 802.3afat or High PoE,12 VDC 25,15.384615384615385,Partial Match,Hikvision_Camera_Specs.pdf
+Image Sensor,Progressive scan RGB CMOS 13,2 MP CMOS,32.432432432432435,Partial Match,Hikvision_Camera_Specs.pdf
+Frame Rate,2530 fps,PAL 1080p25fps NTSC 1080p30fps,36.8421052631579,Partial Match,Hikvision_Camera_Specs.pdf
+Min Illumination Color,0.1 lux BW 0.02 lux,0.0005 Lux  F1.0 AGC ON,47.61904761904761,Partial Match,Hikvision_Camera_Specs.pdf
